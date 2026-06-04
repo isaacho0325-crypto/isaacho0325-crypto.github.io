@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - HO Kwok On (Isaac)</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        nav {
+            background-color: #ffffff;
+            padding: 15px 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+            padding: 10px 20px;
+            border-radius: 25px;
+            background-color: #fde68a;
+            transition: background-color 0.3s;
+        }
+        /* Highlight the active page */
+        nav .active { background-color: #e0d4fc; }
+        nav a:hover { opacity: 0.8; }
+
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            color: white;
+            text-align: right;
+            padding: 180px 50px;
+        }
+        .hero h1 { font-size: 3.5em; margin: 0 0 10px 0; }
+        .hero h2 { font-size: 1.8em; margin: 0; font-weight: 400; }
+
+        .container {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 40px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #e0d4fc;
+            color: #333;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: transform 0.2s;
+        }
+        .btn:hover { transform: scale(1.05); }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="active">HOME</a>
+        <a href="about.html">Self-Introduction</a>
+        <a href="career.html">Career Goal and Plan</a>
+        <a href="learning.html">Life Learning Experiences</a>
+    </nav>
+
+    <header class="hero">
+        <h1>HO Kwok On (Isaac)</h1>
+        <h2>Higher Diploma in Telecommunications and Networking</h2>
+    </header>
+
+    <section class="container">
+        <h3>Welcome to My Professional Portfolio</h3>
+        <p>Explore my academic achievements, technical networking skill sets, and industry experiences as I prepare to launch my career in the telecommunications sector.</p>
+        <a href="about.html" class="btn">Get to Know Me</a>
+    </section>
+
+</body>
+</html>
